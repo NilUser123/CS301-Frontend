@@ -1,25 +1,19 @@
-# Node
-node_modules/
-npm-debug.log
-yarn-error.log
-pnpm-debug.log
+# Environment files
+.env.development
+.env.production
+.env.local
 
-# Build output
+# Dependencies
+node_modules/
+
+# Build
 dist/
 build/
 
-# Environment files
-.env
-.env.local
-.env.*.local
-
-# IDE/editor folders
+# IDE
 .vscode/
 .idea/
-.DS_Store
 
 # Logs
 *.log
-
-# System files
-Thumbs.db
+npm-debug.log*
